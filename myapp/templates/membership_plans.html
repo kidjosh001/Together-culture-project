@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'base.css' %}">
+  </head>
+  <body>
+    <div class="main-container" style="background: #f1e3e3; height: 2000px; position: absolute; overflow: hidden; width: 100%;">
+      
+      <div class="header" style="background: #6b4848; width: 100%; height: 106px; position: absolute; left: 0px; top: 0px;"></div>
+      
+      <div class="main-container" style="background: #f1e3e3; height: 2000px; position: absolute; overflow: hidden; width: 100%;">
+      
+        <div class="header" style="background: #6b4848; width: 100%; height: 106px; position: absolute; left: 0px; top: 0px;"></div>
+        
+        <div class="nav-links" style="display: flex; justify-content: flex-end; align-items: center; height: 106px; padding-right: 40px; position: relative; z-index: 1;">
+          <div class="nav-link" style="margin-left: 20px;">
+            <a href="resources.html" class="link" style="color: #ffffff; font-family: 'Inter-Bold', sans-serif; font-size: 12px; font-weight: 700;">Resources</a> <!-- Add resources link when you finish the HTML resources page -->
+          </div>
+          <div class="nav-link" style="margin-left: 20px;">
+            <a href="membership_plans.html" class="link" style="color: #ffffff; font-family: 'Inter-Bold', sans-serif; font-size: 12px; font-weight: 700;">Membership</a> <!-- Add membership link when you finish the HTML membership page -->
+          </div>
+          <div class="nav-link" style="margin-left: 20px;">
+            <a href="about_us.html" class="link" style="color: #ffffff; font-family: 'Inter-Bold', sans-serif; font-size: 12px; font-weight: 700;">About Us</a>
+          </div>
+          <div class="nav-link" style="margin-left: 20px;">
+            <a href="login.html" class="link" style="color: #ffffff; font-family: 'Inter-Bold', sans-serif; font-size: 12px; font-weight: 700;">Login</a>
+          </div>
+        </div>
+        
+        <a href="/" style="position: absolute; left: 0px; top: 0px; z-index: 2;">
+          <img class="logo" style="width: 158.74px; height: 106px; object-fit: cover;" src="{% static 'img/logo.png' %}" />
+        </a>
+
+      <div style="width: 207px; height: 205px; left: 201px; top: 386px; position: absolute; background: #D9D9D9; display: flex; justify-content: center; align-items: center;">
+        <div style="color: black; font-size: 20px; font-family: Inter; font-weight: 700; text-align: center;">Community Membership</div>
+      </div>
+      <div style="width: 207px; height: auto; left: 201px; top: 601px; position: absolute; text-align: center; color: black; font-size: 16px; font-family: Inter; font-weight: 400; word-wrap: break-word;">
+       For small teams and collaborators.<br>Includes everything in Individual, plus:<br><br>Multi-user access<br>Shared contact lists and notes<br>Team activity tracking<br>Community discussion board or chat
+      </div>
+
+      <div style="width: 207px; height: 205px; left: 549px; top: 386px; position: absolute; background: #D9D9D9; display: flex; justify-content: center; align-items: center;">
+        <div style="color: black; font-size: 20px; font-family: Inter; font-weight: 700; text-align: center;">Creative Workspace Membership</div>
+      </div>
+      <div style="width: 207px; height: auto; left: 549px; top: 601px; position: absolute; text-align: center; color: black; font-size: 16px; font-family: Inter; font-weight: 400; word-wrap: break-word;">
+        For dynamic teams that thrive on collaboration and innovation.<br>Includes everything in Community, plus:<br><br>Project and workflow management tools<br>File storage and sharing<br>Real-time collaboration tools<br>Custom branding options
+      </div>
+
+      <div style="width: 207px; height: 205px; left: 838px; top: 386px; position: absolute; background: #D9D9D9; display: flex; justify-content: center; align-items: center;">
+        <div style="color: black; font-size: 20px; font-family: Inter; font-weight: 700; text-align: center;">Key Access Membership</div>
+      </div>
+      <div style="width: 207px; height: auto; left: 838px; top: 601px; position: absolute; text-align: center; color: black; font-size: 16px; font-family: Inter; font-weight: 400; word-wrap: break-word;">
+        For power users and organizations that need full control.<br>Includes everything in Creative Workspace, plus:<br><br>API access and integrations<br>Advanced customization<br>Dedicated account manager<br>Priority support and onboarding<br>Role-based permissions and security controls<br>Customizable user roles and permissions<br>Advanced analytics and reporting tools<br>Dedicated support and training resources
+      </div>
+    </div>
+  </body>
+</html>
